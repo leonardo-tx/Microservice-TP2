@@ -1,0 +1,10 @@
+name: mysql-test
+services:
+  mysql:
+    build:
+      dockerfile: Dockerfile
+    ports:
+      - "3306:3306"
+    environment:
+      MYSQL_ROOT_PASSWORD: P@SSWORD123
+      MYSQL_DATABASE: mysql_test
